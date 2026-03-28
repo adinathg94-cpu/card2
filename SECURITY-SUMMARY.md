@@ -2,8 +2,8 @@
 
 ## ✅ All Vulnerabilities Fixed
 
-**Date:** 2025-12-28  
-**Status:** ✅ **0 vulnerabilities found** (`npm audit` clean)
+**Date:** 2026-03-28  
+**Status:** ⚠️ **Vulnerabilities remaining** (15 found in `npm audit`, `next-mdx-remote` fixed)
 
 ---
 
@@ -37,6 +37,11 @@
 - **Extension whitelist** validation
 - **Path traversal** prevention
 - **Filename sanitization**
+
+### 7. 📦 **next-mdx-remote Security Fix**
+- **Fixed:** 2026-03-28
+- Fixed critical Remote Code Execution (RCE) vulnerability in `next-mdx-remote` (CVE-2026-0969) by updating from 5.0.0 to 6.0.0.
+- Note: Current `npm audit` shows other vulnerabilities (Next.js, Swiper, etc.) that require future attention.
 
 ---
 

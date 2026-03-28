@@ -2,9 +2,9 @@
 
 import { useState, useEffect } from "react";
 import { useRouter, useParams } from "next/navigation";
-import AdminLayout from "@/app/admin/components/AdminLayout";
-import RichTextEditor from "@/app/admin/components/RichTextEditor";
-import ImageUpload from "@/app/admin/components/ImageUpload";
+import AdminLayout from "../../../components/AdminLayout";
+import RichTextEditor from "../../../components/RichTextEditor";
+import ImageUpload from "../../../components/ImageUpload";
 
 export default function EditProgramPage() {
   const router = useRouter();

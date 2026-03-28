@@ -73,6 +73,12 @@ This document outlines the security vulnerabilities that were identified and fix
   - Sanitize filename characters
 - **Status:** ✅ FIXED
 
+### 7. **Critical: next-mdx-remote RCE Vulnerability**
+- **Severity:** Critical (CVE-2026-0969)
+- **Issue:** `next-mdx-remote <=5.0.0` was vulnerable to insecure MDX evaluation leading to RCE
+- **Fix:** Updated `next-mdx-remote` to version 6.0.0
+- **Status:** ✅ FIXED (2026-03-28)
+
 ---
 
 ## 🔒 Security Best Practices Implemented
@@ -215,11 +221,6 @@ Should complete without errors.
 
 ## ✍️ Changelog
 
-### 2025-12-28
-- Fixed Quill XSS vulnerability (CVE)
-- Removed hardcoded API key
-- Implemented cryptographically secure session tokens
-- Added rate limiting to login and contact endpoints
-- Enhanced input validation and sanitization
-- Improved file upload security
-- All vulnerabilities resolved (npm audit clean)
+### 2026-03-28
+- Fixed critical Remote Code Execution (RCE) vulnerability in `next-mdx-remote` (CVE-2026-0969) by updating from 5.0.0 to 6.0.0.
+- Note: New vulnerabilities (Next.js, Swiper, axios, etc.) have been identified and require further attention.
