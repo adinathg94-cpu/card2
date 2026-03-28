@@ -9,6 +9,7 @@
     "dev": "next dev",
     "build": "next build",
     "build:deploy": "npm run build && node scripts/create-deployment-package.js",
+    "build:hostinger": "powershell scripts/create-hostinger-package.ps1",
     "start": "next start",
     "lint": "next lint",
     "format": "prettier -w ./src",
